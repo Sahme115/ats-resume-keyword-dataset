@@ -1,0 +1,125 @@
+[
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "A/B testing",
+    "synonyms": [
+      "experimentation"
+    ],
+    "example_bullet": "Ran trial-to-paid A/B test; documented results for leadership."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "user research",
+    "synonyms": [
+      "interviews",
+      "usability"
+    ],
+    "example_bullet": "Ran 14 customer interviews for SMB pricing redesign."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Amplitude",
+    "synonyms": [
+      "analytics",
+      "Mixpanel"
+    ],
+    "example_bullet": "Defined event taxonomy in Amplitude before homepage test."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "stakeholder management",
+    "synonyms": [
+      "cross-functional"
+    ],
+    "example_bullet": "Ran weekly sync with eng, design, and sales enablement."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "prioritization",
+    "synonyms": [
+      "RICE",
+      "ICE"
+    ],
+    "example_bullet": "Prioritized backlog using RICE with eng estimates."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "A/B testing",
+    "synonyms": [
+      "experimentation"
+    ],
+    "example_bullet": "Ran trial-to-paid A/B test; documented results for leadership."
+  },
+  {
+    "role": "product-manager",
+    "level": "junior",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "junior",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  }
+]

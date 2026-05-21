@@ -1,0 +1,971 @@
+[
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "AWS",
+    "synonyms": [
+      "Amazon Web Services",
+      "Lambda",
+      "RDS"
+    ],
+    "example_bullet": "Deployed Lambda workers behind SQS for async billing."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Kubernetes",
+    "synonyms": [
+      "k8s",
+      "EKS",
+      "GKE"
+    ],
+    "example_bullet": "Ran production workloads on EKS with Helm charts."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "PostgreSQL",
+    "synonyms": [
+      "Postgres",
+      "SQL"
+    ],
+    "example_bullet": "Designed Postgres schemas for multi-tenant billing data."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "CI/CD",
+    "synonyms": [
+      "GitHub Actions",
+      "Jenkins"
+    ],
+    "example_bullet": "Cut CI time by parallelizing tests in GitHub Actions."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "microservices",
+    "synonyms": [
+      "distributed systems"
+    ],
+    "example_bullet": "Split checkout monolith into three microservices."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "code review",
+    "synonyms": [
+      "PR review"
+    ],
+    "example_bullet": "Reviewed 4\u20136 PRs per week for the payments squad."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "on-call",
+    "synonyms": [
+      "incident response",
+      "pager"
+    ],
+    "example_bullet": "Carried pager one week per month; rewrote runbook after Q3 outage."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "AWS",
+    "synonyms": [
+      "Amazon Web Services",
+      "Lambda",
+      "RDS"
+    ],
+    "example_bullet": "Deployed Lambda workers behind SQS for async billing."
+  },
+  {
+    "role": "software-engineer",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "A/B testing",
+    "synonyms": [
+      "experimentation"
+    ],
+    "example_bullet": "Ran trial-to-paid A/B test; documented results for leadership."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "product",
+    "keyword": "user research",
+    "synonyms": [
+      "interviews",
+      "usability"
+    ],
+    "example_bullet": "Ran 14 customer interviews for SMB pricing redesign."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Amplitude",
+    "synonyms": [
+      "analytics",
+      "Mixpanel"
+    ],
+    "example_bullet": "Defined event taxonomy in Amplitude before homepage test."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "stakeholder management",
+    "synonyms": [
+      "cross-functional"
+    ],
+    "example_bullet": "Ran weekly sync with eng, design, and sales enablement."
+  },
+  {
+    "role": "product-manager",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "prioritization",
+    "synonyms": [
+      "RICE",
+      "ICE"
+    ],
+    "example_bullet": "Prioritized backlog using RICE with eng estimates."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  },
+  {
+    "role": "product-manager",
+    "level": "senior",
+    "category": "product",
+    "keyword": "A/B testing",
+    "synonyms": [
+      "experimentation"
+    ],
+    "example_bullet": "Ran trial-to-paid A/B test; documented results for leadership."
+  },
+  {
+    "role": "product-manager",
+    "level": "junior",
+    "category": "product",
+    "keyword": "PRD",
+    "synonyms": [
+      "product requirements"
+    ],
+    "example_bullet": "Wrote the PRD for enterprise audit-log launch."
+  },
+  {
+    "role": "product-manager",
+    "level": "junior",
+    "category": "product",
+    "keyword": "roadmap",
+    "synonyms": [
+      "product planning"
+    ],
+    "example_bullet": "Owned Q3 roadmap for onboarding and billing surfaces."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "dbt",
+    "synonyms": [
+      "data build tool"
+    ],
+    "example_bullet": "Maintained dbt models for finance mart tables."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Looker",
+    "synonyms": [
+      "LookML",
+      "Tableau"
+    ],
+    "example_bullet": "Built Looker explores for sales quota dashboards."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "ETL",
+    "synonyms": [
+      "data pipeline"
+    ],
+    "example_bullet": "Documented ETL failures and added alerts in Airflow."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "data visualization",
+    "synonyms": [
+      "dashboards"
+    ],
+    "example_bullet": "Shipped executive dashboard used in Monday revenue review."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "dbt",
+    "synonyms": [
+      "data build tool"
+    ],
+    "example_bullet": "Maintained dbt models for finance mart tables."
+  },
+  {
+    "role": "data-analyst",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "email marketing",
+    "synonyms": [
+      "lifecycle",
+      "HubSpot"
+    ],
+    "example_bullet": "Owned weekly lifecycle sends for three segments in HubSpot."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "content marketing",
+    "synonyms": [
+      "blog",
+      "editorial"
+    ],
+    "example_bullet": "Wrote six-post migration guide series; top referrer to signup."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "HubSpot",
+    "synonyms": [
+      "CRM marketing"
+    ],
+    "example_bullet": "Pulled Monday campaign report from HubSpot for demand-gen lead."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "campaign management",
+    "synonyms": [
+      "go-to-market"
+    ],
+    "example_bullet": "Ran co-marketing webinar with partner; owned landing + email."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "email marketing",
+    "synonyms": [
+      "lifecycle",
+      "HubSpot"
+    ],
+    "example_bullet": "Owned weekly lifecycle sends for three segments in HubSpot."
+  },
+  {
+    "role": "marketing",
+    "level": "junior",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "junior",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "discovery call",
+    "synonyms": [
+      "qualification",
+      "BANT"
+    ],
+    "example_bullet": "Rewrote SMB discovery template adopted team-wide."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "enterprise sales",
+    "synonyms": [
+      "complex deal"
+    ],
+    "example_bullet": "Closed $340k ACV expansion over four-month cycle with SE."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC"
+    ],
+    "example_bullet": "Logged activities and next steps in Salesforce daily."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "objection handling",
+    "synonyms": [
+      "negotiation"
+    ],
+    "example_bullet": "Partnered with SE on security review for regulated accounts."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "discovery call",
+    "synonyms": [
+      "qualification",
+      "BANT"
+    ],
+    "example_bullet": "Rewrote SMB discovery template adopted team-wide."
+  },
+  {
+    "role": "sales",
+    "level": "junior",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "junior",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "design systems",
+    "synonyms": [
+      "component library"
+    ],
+    "example_bullet": "Migrated marketing site to design system in Q3."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "prototyping",
+    "synonyms": [
+      "wireframes"
+    ],
+    "example_bullet": "Prototyped checkout flow in Figma before eng estimate."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "accessibility",
+    "synonyms": [
+      "WCAG",
+      "a11y"
+    ],
+    "example_bullet": "Fixed contrast issues to meet WCAG AA on settings screens."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "design critique",
+    "synonyms": [
+      "crit"
+    ],
+    "example_bullet": "Presented mobile rewrite concepts in weekly design crit."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "design systems",
+    "synonyms": [
+      "component library"
+    ],
+    "example_bullet": "Migrated marketing site to design system in Q3."
+  },
+  {
+    "role": "design",
+    "level": "junior",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "junior",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "process improvement",
+    "synonyms": [
+      "workflow"
+    ],
+    "example_bullet": "Cut month-end close from 9 to 6 business days with checklist."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "vendor management",
+    "synonyms": [
+      "RFP"
+    ],
+    "example_bullet": "Ran expense-tool RFP; cut per-seat cost from $18 to $11."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Looker",
+    "synonyms": [
+      "BI"
+    ],
+    "example_bullet": "Maintained Looker models for pipeline reporting."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "forecasting",
+    "synonyms": [
+      "planning"
+    ],
+    "example_bullet": "Aligned HubSpot fields with finance forecasting cadence."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "process improvement",
+    "synonyms": [
+      "workflow"
+    ],
+    "example_bullet": "Cut month-end close from 9 to 6 business days with checklist."
+  },
+  {
+    "role": "operations",
+    "level": "junior",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "junior",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "GAAP",
+    "synonyms": [
+      "accounting standards"
+    ],
+    "example_bullet": "Supported audit prep for revenue recognition policy."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "budgeting",
+    "synonyms": [
+      "forecast"
+    ],
+    "example_bullet": "Consolidated budget inputs from 6 department leads."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Excel",
+    "synonyms": [
+      "spreadsheets"
+    ],
+    "example_bullet": "Automated recurring journal entries with validated templates."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "month-end close",
+    "synonyms": [
+      "close process"
+    ],
+    "example_bullet": "Documented close checklist; reduced close to 6 days."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "GAAP",
+    "synonyms": [
+      "accounting standards"
+    ],
+    "example_bullet": "Supported audit prep for revenue recognition policy."
+  },
+  {
+    "role": "finance",
+    "level": "junior",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "junior",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  }
+]

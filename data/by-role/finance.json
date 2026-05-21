@@ -1,0 +1,115 @@
+[
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "GAAP",
+    "synonyms": [
+      "accounting standards"
+    ],
+    "example_bullet": "Supported audit prep for revenue recognition policy."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "finance",
+    "keyword": "budgeting",
+    "synonyms": [
+      "forecast"
+    ],
+    "example_bullet": "Consolidated budget inputs from 6 department leads."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Excel",
+    "synonyms": [
+      "spreadsheets"
+    ],
+    "example_bullet": "Automated recurring journal entries with validated templates."
+  },
+  {
+    "role": "finance",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "month-end close",
+    "synonyms": [
+      "close process"
+    ],
+    "example_bullet": "Documented close checklist; reduced close to 6 days."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  },
+  {
+    "role": "finance",
+    "level": "senior",
+    "category": "finance",
+    "keyword": "GAAP",
+    "synonyms": [
+      "accounting standards"
+    ],
+    "example_bullet": "Supported audit prep for revenue recognition policy."
+  },
+  {
+    "role": "finance",
+    "level": "junior",
+    "category": "finance",
+    "keyword": "financial modeling",
+    "synonyms": [
+      "Excel",
+      "Google Sheets"
+    ],
+    "example_bullet": "Built FY25 headcount model used by CFO."
+  },
+  {
+    "role": "finance",
+    "level": "junior",
+    "category": "finance",
+    "keyword": "FP&A",
+    "synonyms": [
+      "planning and analysis"
+    ],
+    "example_bullet": "Owned departmental variance analysis monthly."
+  }
+]

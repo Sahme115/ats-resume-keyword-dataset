@@ -1,0 +1,121 @@
+[
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "email marketing",
+    "synonyms": [
+      "lifecycle",
+      "HubSpot"
+    ],
+    "example_bullet": "Owned weekly lifecycle sends for three segments in HubSpot."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "channel",
+    "keyword": "content marketing",
+    "synonyms": [
+      "blog",
+      "editorial"
+    ],
+    "example_bullet": "Wrote six-post migration guide series; top referrer to signup."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "HubSpot",
+    "synonyms": [
+      "CRM marketing"
+    ],
+    "example_bullet": "Pulled Monday campaign report from HubSpot for demand-gen lead."
+  },
+  {
+    "role": "marketing",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "campaign management",
+    "synonyms": [
+      "go-to-market"
+    ],
+    "example_bullet": "Ran co-marketing webinar with partner; owned landing + email."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  },
+  {
+    "role": "marketing",
+    "level": "senior",
+    "category": "channel",
+    "keyword": "email marketing",
+    "synonyms": [
+      "lifecycle",
+      "HubSpot"
+    ],
+    "example_bullet": "Owned weekly lifecycle sends for three segments in HubSpot."
+  },
+  {
+    "role": "marketing",
+    "level": "junior",
+    "category": "channel",
+    "keyword": "SEO",
+    "synonyms": [
+      "search engine optimization",
+      "GSC"
+    ],
+    "example_bullet": "Refreshed 22 posts; avg position improved 4 slots in GSC."
+  },
+  {
+    "role": "marketing",
+    "level": "junior",
+    "category": "channel",
+    "keyword": "paid social",
+    "synonyms": [
+      "LinkedIn Ads",
+      "Meta Ads"
+    ],
+    "example_bullet": "Rebuilt LinkedIn funnel for enterprise MQLs."
+  }
+]

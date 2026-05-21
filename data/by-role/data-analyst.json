@@ -1,0 +1,122 @@
+[
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "dbt",
+    "synonyms": [
+      "data build tool"
+    ],
+    "example_bullet": "Maintained dbt models for finance mart tables."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Looker",
+    "synonyms": [
+      "LookML",
+      "Tableau"
+    ],
+    "example_bullet": "Built Looker explores for sales quota dashboards."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "ETL",
+    "synonyms": [
+      "data pipeline"
+    ],
+    "example_bullet": "Documented ETL failures and added alerts in Airflow."
+  },
+  {
+    "role": "data-analyst",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "data visualization",
+    "synonyms": [
+      "dashboards"
+    ],
+    "example_bullet": "Shipped executive dashboard used in Monday revenue review."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  },
+  {
+    "role": "data-analyst",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "dbt",
+    "synonyms": [
+      "data build tool"
+    ],
+    "example_bullet": "Maintained dbt models for finance mart tables."
+  },
+  {
+    "role": "data-analyst",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "SQL",
+    "synonyms": [
+      "BigQuery",
+      "Snowflake",
+      "Redshift"
+    ],
+    "example_bullet": "Wrote SQL models for weekly revenue reporting in Snowflake."
+  },
+  {
+    "role": "data-analyst",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "pandas",
+      "Jupyter"
+    ],
+    "example_bullet": "Built pandas pipelines for marketing attribution cleanup."
+  }
+]

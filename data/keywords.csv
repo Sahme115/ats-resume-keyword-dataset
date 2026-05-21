@@ -1,0 +1,93 @@
+role,level,category,keyword,synonyms,example_bullet
+software-engineer,mid,technical,Python,python3,Built payment webhooks in Python with FastAPI and Postgres.
+software-engineer,mid,technical,Java,Spring Boot|Spring,Maintained Java services on Spring Boot for the orders API.
+software-engineer,mid,technical,AWS,Amazon Web Services|Lambda|RDS,Deployed Lambda workers behind SQS for async billing.
+software-engineer,mid,technical,Kubernetes,k8s|EKS|GKE,Ran production workloads on EKS with Helm charts.
+software-engineer,mid,technical,PostgreSQL,Postgres|SQL,Designed Postgres schemas for multi-tenant billing data.
+software-engineer,mid,technical,CI/CD,GitHub Actions|Jenkins,Cut CI time by parallelizing tests in GitHub Actions.
+software-engineer,mid,technical,microservices,distributed systems,Split checkout monolith into three microservices.
+software-engineer,mid,soft,code review,PR review,Reviewed 4–6 PRs per week for the payments squad.
+software-engineer,mid,soft,on-call,incident response|pager,Carried pager one week per month; rewrote runbook after Q3 outage.
+software-engineer,senior,technical,Python,python3,Built payment webhooks in Python with FastAPI and Postgres.
+software-engineer,senior,technical,Java,Spring Boot|Spring,Maintained Java services on Spring Boot for the orders API.
+software-engineer,senior,technical,AWS,Amazon Web Services|Lambda|RDS,Deployed Lambda workers behind SQS for async billing.
+software-engineer,junior,technical,Python,python3,Built payment webhooks in Python with FastAPI and Postgres.
+software-engineer,junior,technical,Java,Spring Boot|Spring,Maintained Java services on Spring Boot for the orders API.
+product-manager,mid,product,PRD,product requirements,Wrote the PRD for enterprise audit-log launch.
+product-manager,mid,product,roadmap,product planning,Owned Q3 roadmap for onboarding and billing surfaces.
+product-manager,mid,product,A/B testing,experimentation,Ran trial-to-paid A/B test; documented results for leadership.
+product-manager,mid,product,user research,interviews|usability,Ran 14 customer interviews for SMB pricing redesign.
+product-manager,mid,technical,Amplitude,analytics|Mixpanel,Defined event taxonomy in Amplitude before homepage test.
+product-manager,mid,soft,stakeholder management,cross-functional,"Ran weekly sync with eng, design, and sales enablement."
+product-manager,mid,soft,prioritization,RICE|ICE,Prioritized backlog using RICE with eng estimates.
+product-manager,senior,product,PRD,product requirements,Wrote the PRD for enterprise audit-log launch.
+product-manager,senior,product,roadmap,product planning,Owned Q3 roadmap for onboarding and billing surfaces.
+product-manager,senior,product,A/B testing,experimentation,Ran trial-to-paid A/B test; documented results for leadership.
+product-manager,junior,product,PRD,product requirements,Wrote the PRD for enterprise audit-log launch.
+product-manager,junior,product,roadmap,product planning,Owned Q3 roadmap for onboarding and billing surfaces.
+data-analyst,mid,technical,SQL,BigQuery|Snowflake|Redshift,Wrote SQL models for weekly revenue reporting in Snowflake.
+data-analyst,mid,technical,Python,pandas|Jupyter,Built pandas pipelines for marketing attribution cleanup.
+data-analyst,mid,technical,dbt,data build tool,Maintained dbt models for finance mart tables.
+data-analyst,mid,technical,Looker,LookML|Tableau,Built Looker explores for sales quota dashboards.
+data-analyst,mid,technical,ETL,data pipeline,Documented ETL failures and added alerts in Airflow.
+data-analyst,mid,soft,data visualization,dashboards,Shipped executive dashboard used in Monday revenue review.
+data-analyst,senior,technical,SQL,BigQuery|Snowflake|Redshift,Wrote SQL models for weekly revenue reporting in Snowflake.
+data-analyst,senior,technical,Python,pandas|Jupyter,Built pandas pipelines for marketing attribution cleanup.
+data-analyst,senior,technical,dbt,data build tool,Maintained dbt models for finance mart tables.
+data-analyst,junior,technical,SQL,BigQuery|Snowflake|Redshift,Wrote SQL models for weekly revenue reporting in Snowflake.
+data-analyst,junior,technical,Python,pandas|Jupyter,Built pandas pipelines for marketing attribution cleanup.
+marketing,mid,channel,SEO,search engine optimization|GSC,Refreshed 22 posts; avg position improved 4 slots in GSC.
+marketing,mid,channel,paid social,LinkedIn Ads|Meta Ads,Rebuilt LinkedIn funnel for enterprise MQLs.
+marketing,mid,channel,email marketing,lifecycle|HubSpot,Owned weekly lifecycle sends for three segments in HubSpot.
+marketing,mid,channel,content marketing,blog|editorial,Wrote six-post migration guide series; top referrer to signup.
+marketing,mid,technical,HubSpot,CRM marketing,Pulled Monday campaign report from HubSpot for demand-gen lead.
+marketing,mid,soft,campaign management,go-to-market,Ran co-marketing webinar with partner; owned landing + email.
+marketing,senior,channel,SEO,search engine optimization|GSC,Refreshed 22 posts; avg position improved 4 slots in GSC.
+marketing,senior,channel,paid social,LinkedIn Ads|Meta Ads,Rebuilt LinkedIn funnel for enterprise MQLs.
+marketing,senior,channel,email marketing,lifecycle|HubSpot,Owned weekly lifecycle sends for three segments in HubSpot.
+marketing,junior,channel,SEO,search engine optimization|GSC,Refreshed 22 posts; avg position improved 4 slots in GSC.
+marketing,junior,channel,paid social,LinkedIn Ads|Meta Ads,Rebuilt LinkedIn funnel for enterprise MQLs.
+sales,mid,sales,quota attainment,quota|target,142% of FY24 quota ($1.6M vs $1.1M target) if disclosable.
+sales,mid,sales,pipeline management,CRM|forecast,Maintained forecast in Salesforce with stage definitions.
+sales,mid,sales,discovery call,qualification|BANT,Rewrote SMB discovery template adopted team-wide.
+sales,mid,sales,enterprise sales,complex deal,Closed $340k ACV expansion over four-month cycle with SE.
+sales,mid,technical,Salesforce,SFDC,Logged activities and next steps in Salesforce daily.
+sales,mid,soft,objection handling,negotiation,Partnered with SE on security review for regulated accounts.
+sales,senior,sales,quota attainment,quota|target,142% of FY24 quota ($1.6M vs $1.1M target) if disclosable.
+sales,senior,sales,pipeline management,CRM|forecast,Maintained forecast in Salesforce with stage definitions.
+sales,senior,sales,discovery call,qualification|BANT,Rewrote SMB discovery template adopted team-wide.
+sales,junior,sales,quota attainment,quota|target,142% of FY24 quota ($1.6M vs $1.1M target) if disclosable.
+sales,junior,sales,pipeline management,CRM|forecast,Maintained forecast in Salesforce with stage definitions.
+design,mid,design,Figma,design tools,Built design system v1 in Figma with 24 components.
+design,mid,design,user research,usability testing,Ran 8 sessions on permissions model; changed IA after week two.
+design,mid,design,design systems,component library,Migrated marketing site to design system in Q3.
+design,mid,design,prototyping,wireframes,Prototyped checkout flow in Figma before eng estimate.
+design,mid,design,accessibility,WCAG|a11y,Fixed contrast issues to meet WCAG AA on settings screens.
+design,mid,soft,design critique,crit,Presented mobile rewrite concepts in weekly design crit.
+design,senior,design,Figma,design tools,Built design system v1 in Figma with 24 components.
+design,senior,design,user research,usability testing,Ran 8 sessions on permissions model; changed IA after week two.
+design,senior,design,design systems,component library,Migrated marketing site to design system in Q3.
+design,junior,design,Figma,design tools,Built design system v1 in Figma with 24 components.
+design,junior,design,user research,usability testing,Ran 8 sessions on permissions model; changed IA after week two.
+operations,mid,ops,Salesforce,SFDC|CRM admin,Own Salesforce instance and lead-routing rules.
+operations,mid,ops,RevOps,revenue operations,Built Monday forecast dashboard in Looker for VP Sales.
+operations,mid,ops,process improvement,workflow,Cut month-end close from 9 to 6 business days with checklist.
+operations,mid,ops,vendor management,RFP,Ran expense-tool RFP; cut per-seat cost from $18 to $11.
+operations,mid,technical,Looker,BI,Maintained Looker models for pipeline reporting.
+operations,mid,soft,forecasting,planning,Aligned HubSpot fields with finance forecasting cadence.
+operations,senior,ops,Salesforce,SFDC|CRM admin,Own Salesforce instance and lead-routing rules.
+operations,senior,ops,RevOps,revenue operations,Built Monday forecast dashboard in Looker for VP Sales.
+operations,senior,ops,process improvement,workflow,Cut month-end close from 9 to 6 business days with checklist.
+operations,junior,ops,Salesforce,SFDC|CRM admin,Own Salesforce instance and lead-routing rules.
+operations,junior,ops,RevOps,revenue operations,Built Monday forecast dashboard in Looker for VP Sales.
+finance,mid,finance,financial modeling,Excel|Google Sheets,Built FY25 headcount model used by CFO.
+finance,mid,finance,FP&A,planning and analysis,Owned departmental variance analysis monthly.
+finance,mid,finance,GAAP,accounting standards,Supported audit prep for revenue recognition policy.
+finance,mid,finance,budgeting,forecast,Consolidated budget inputs from 6 department leads.
+finance,mid,technical,Excel,spreadsheets,Automated recurring journal entries with validated templates.
+finance,mid,soft,month-end close,close process,Documented close checklist; reduced close to 6 days.
+finance,senior,finance,financial modeling,Excel|Google Sheets,Built FY25 headcount model used by CFO.
+finance,senior,finance,FP&A,planning and analysis,Owned departmental variance analysis monthly.
+finance,senior,finance,GAAP,accounting standards,Supported audit prep for revenue recognition policy.
+finance,junior,finance,financial modeling,Excel|Google Sheets,Built FY25 headcount model used by CFO.
+finance,junior,finance,FP&A,planning and analysis,Owned departmental variance analysis monthly.

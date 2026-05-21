@@ -1,0 +1,115 @@
+[
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "process improvement",
+    "synonyms": [
+      "workflow"
+    ],
+    "example_bullet": "Cut month-end close from 9 to 6 business days with checklist."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "ops",
+    "keyword": "vendor management",
+    "synonyms": [
+      "RFP"
+    ],
+    "example_bullet": "Ran expense-tool RFP; cut per-seat cost from $18 to $11."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Looker",
+    "synonyms": [
+      "BI"
+    ],
+    "example_bullet": "Maintained Looker models for pipeline reporting."
+  },
+  {
+    "role": "operations",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "forecasting",
+    "synonyms": [
+      "planning"
+    ],
+    "example_bullet": "Aligned HubSpot fields with finance forecasting cadence."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  },
+  {
+    "role": "operations",
+    "level": "senior",
+    "category": "ops",
+    "keyword": "process improvement",
+    "synonyms": [
+      "workflow"
+    ],
+    "example_bullet": "Cut month-end close from 9 to 6 business days with checklist."
+  },
+  {
+    "role": "operations",
+    "level": "junior",
+    "category": "ops",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC",
+      "CRM admin"
+    ],
+    "example_bullet": "Own Salesforce instance and lead-routing rules."
+  },
+  {
+    "role": "operations",
+    "level": "junior",
+    "category": "ops",
+    "keyword": "RevOps",
+    "synonyms": [
+      "revenue operations"
+    ],
+    "example_bullet": "Built Monday forecast dashboard in Looker for VP Sales."
+  }
+]

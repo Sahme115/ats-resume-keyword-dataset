@@ -1,0 +1,113 @@
+[
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "design systems",
+    "synonyms": [
+      "component library"
+    ],
+    "example_bullet": "Migrated marketing site to design system in Q3."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "prototyping",
+    "synonyms": [
+      "wireframes"
+    ],
+    "example_bullet": "Prototyped checkout flow in Figma before eng estimate."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "design",
+    "keyword": "accessibility",
+    "synonyms": [
+      "WCAG",
+      "a11y"
+    ],
+    "example_bullet": "Fixed contrast issues to meet WCAG AA on settings screens."
+  },
+  {
+    "role": "design",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "design critique",
+    "synonyms": [
+      "crit"
+    ],
+    "example_bullet": "Presented mobile rewrite concepts in weekly design crit."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  },
+  {
+    "role": "design",
+    "level": "senior",
+    "category": "design",
+    "keyword": "design systems",
+    "synonyms": [
+      "component library"
+    ],
+    "example_bullet": "Migrated marketing site to design system in Q3."
+  },
+  {
+    "role": "design",
+    "level": "junior",
+    "category": "design",
+    "keyword": "Figma",
+    "synonyms": [
+      "design tools"
+    ],
+    "example_bullet": "Built design system v1 in Figma with 24 components."
+  },
+  {
+    "role": "design",
+    "level": "junior",
+    "category": "design",
+    "keyword": "user research",
+    "synonyms": [
+      "usability testing"
+    ],
+    "example_bullet": "Ran 8 sessions on permissions model; changed IA after week two."
+  }
+]

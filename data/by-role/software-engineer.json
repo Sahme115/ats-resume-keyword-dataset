@@ -1,0 +1,154 @@
+[
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "AWS",
+    "synonyms": [
+      "Amazon Web Services",
+      "Lambda",
+      "RDS"
+    ],
+    "example_bullet": "Deployed Lambda workers behind SQS for async billing."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Kubernetes",
+    "synonyms": [
+      "k8s",
+      "EKS",
+      "GKE"
+    ],
+    "example_bullet": "Ran production workloads on EKS with Helm charts."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "PostgreSQL",
+    "synonyms": [
+      "Postgres",
+      "SQL"
+    ],
+    "example_bullet": "Designed Postgres schemas for multi-tenant billing data."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "CI/CD",
+    "synonyms": [
+      "GitHub Actions",
+      "Jenkins"
+    ],
+    "example_bullet": "Cut CI time by parallelizing tests in GitHub Actions."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "microservices",
+    "synonyms": [
+      "distributed systems"
+    ],
+    "example_bullet": "Split checkout monolith into three microservices."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "code review",
+    "synonyms": [
+      "PR review"
+    ],
+    "example_bullet": "Reviewed 4\u20136 PRs per week for the payments squad."
+  },
+  {
+    "role": "software-engineer",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "on-call",
+    "synonyms": [
+      "incident response",
+      "pager"
+    ],
+    "example_bullet": "Carried pager one week per month; rewrote runbook after Q3 outage."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  },
+  {
+    "role": "software-engineer",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "AWS",
+    "synonyms": [
+      "Amazon Web Services",
+      "Lambda",
+      "RDS"
+    ],
+    "example_bullet": "Deployed Lambda workers behind SQS for async billing."
+  },
+  {
+    "role": "software-engineer",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Python",
+    "synonyms": [
+      "python3"
+    ],
+    "example_bullet": "Built payment webhooks in Python with FastAPI and Postgres."
+  },
+  {
+    "role": "software-engineer",
+    "level": "junior",
+    "category": "technical",
+    "keyword": "Java",
+    "synonyms": [
+      "Spring Boot",
+      "Spring"
+    ],
+    "example_bullet": "Maintained Java services on Spring Boot for the orders API."
+  }
+]

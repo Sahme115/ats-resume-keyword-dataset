@@ -1,0 +1,120 @@
+[
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "discovery call",
+    "synonyms": [
+      "qualification",
+      "BANT"
+    ],
+    "example_bullet": "Rewrote SMB discovery template adopted team-wide."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "sales",
+    "keyword": "enterprise sales",
+    "synonyms": [
+      "complex deal"
+    ],
+    "example_bullet": "Closed $340k ACV expansion over four-month cycle with SE."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "SFDC"
+    ],
+    "example_bullet": "Logged activities and next steps in Salesforce daily."
+  },
+  {
+    "role": "sales",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "objection handling",
+    "synonyms": [
+      "negotiation"
+    ],
+    "example_bullet": "Partnered with SE on security review for regulated accounts."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  },
+  {
+    "role": "sales",
+    "level": "senior",
+    "category": "sales",
+    "keyword": "discovery call",
+    "synonyms": [
+      "qualification",
+      "BANT"
+    ],
+    "example_bullet": "Rewrote SMB discovery template adopted team-wide."
+  },
+  {
+    "role": "sales",
+    "level": "junior",
+    "category": "sales",
+    "keyword": "quota attainment",
+    "synonyms": [
+      "quota",
+      "target"
+    ],
+    "example_bullet": "142% of FY24 quota ($1.6M vs $1.1M target) if disclosable."
+  },
+  {
+    "role": "sales",
+    "level": "junior",
+    "category": "sales",
+    "keyword": "pipeline management",
+    "synonyms": [
+      "CRM",
+      "forecast"
+    ],
+    "example_bullet": "Maintained forecast in Salesforce with stage definitions."
+  }
+]
