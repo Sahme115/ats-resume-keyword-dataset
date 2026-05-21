@@ -2,7 +2,20 @@
 
 > Structured ATS keywords by role — with synonyms and example bullets that parse cleanly and read like a human wrote them.
 
-Open dataset for job seekers, resume tools, and researchers. **92 entries** across 8 roles. MIT licensed.
+Open dataset for job seekers, resume tools, and researchers. **120+ entries** across 10 roles. MIT licensed.
+
+## Downloads
+
+- [ATS keyword cheat sheet (PDF)](downloads/ats-keyword-cheatsheet.pdf) — 8 role families, one page
+- [Same cheat sheet as Markdown](downloads/ats-keyword-cheatsheet.md)
+
+## Live tool preview
+
+This dataset feeds the keyword-match step at [cvpage.org/ats-resume-checker](https://cvpage.org/ats-resume-checker):
+
+![ATS Resume Checker UI](screenshots/ats-checker.png)
+
+![Companion humanizer flow](screenshots/humanizer-empty.png)
 
 ---
 
@@ -61,14 +74,12 @@ se = [e for e in data if e["role"] == "software-engineer"]
 
 ## Roles covered
 
-- software-engineer
-- product-manager
-- data-analyst
-- marketing
-- sales
-- design
-- operations
-- finance
+- software-engineer · product-manager · data-analyst · marketing · sales · design · operations · finance · customer-success · engineering-management
+
+## ATS pass vs fail
+
+- [examples/ats-pass-vs-fail/](examples/ats-pass-vs-fail/) — 3 pass, 3 fail patterns
+- [docs/keyword-density.md](docs/keyword-density.md) — 8–12 keywords in bullets, not footers
 
 ---
 

@@ -1,0 +1,126 @@
+[
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "customer success",
+    "synonyms": [
+      "CSM",
+      "client success"
+    ],
+    "example_bullet": "Owned 28 mid-market accounts; ran quarterly business reviews with each."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "net revenue retention",
+    "synonyms": [
+      "NRR",
+      "retention"
+    ],
+    "example_bullet": "Hit 112% NRR in FY24 after restructuring the upsell motion with sales."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "onboarding",
+    "synonyms": [
+      "implementation"
+    ],
+    "example_bullet": "Rewrote the 30-day onboarding playbook; cut time-to-first-value from ~18 to ~9 days."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Gainsight",
+    "synonyms": [
+      "CS platform"
+    ],
+    "example_bullet": "Measured time-to-first-value in Gainsight after the playbook rollout."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "CRM"
+    ],
+    "example_bullet": "Synced account health scores from Salesforce into the weekly CS standup."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "quarterly business review",
+    "synonyms": [
+      "QBR"
+    ],
+    "example_bullet": "Ran QBRs for top-10 accounts; documented expansion risks in the CRM."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "churn",
+    "synonyms": [
+      "retention risk"
+    ],
+    "example_bullet": "Flagged at-risk accounts using product-usage drops; partnered with support on save plays."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "expansion",
+    "synonyms": [
+      "upsell"
+    ],
+    "example_bullet": "Closed three expansion deals from existing accounts in H2."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "customer success",
+    "synonyms": [
+      "CSM",
+      "client success"
+    ],
+    "example_bullet": "Owned 28 mid-market accounts; ran quarterly business reviews with each."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "net revenue retention",
+    "synonyms": [
+      "NRR",
+      "retention"
+    ],
+    "example_bullet": "Hit 112% NRR in FY24 after restructuring the upsell motion with sales."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "onboarding",
+    "synonyms": [
+      "implementation"
+    ],
+    "example_bullet": "Rewrote the 30-day onboarding playbook; cut time-to-first-value from ~18 to ~9 days."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Gainsight",
+    "synonyms": [
+      "CS platform"
+    ],
+    "example_bullet": "Measured time-to-first-value in Gainsight after the playbook rollout."
+  }
+]

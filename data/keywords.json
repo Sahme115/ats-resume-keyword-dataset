@@ -967,5 +967,254 @@
       "planning and analysis"
     ],
     "example_bullet": "Owned departmental variance analysis monthly."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "customer success",
+    "synonyms": [
+      "CSM",
+      "client success"
+    ],
+    "example_bullet": "Owned 28 mid-market accounts; ran quarterly business reviews with each."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "net revenue retention",
+    "synonyms": [
+      "NRR",
+      "retention"
+    ],
+    "example_bullet": "Hit 112% NRR in FY24 after restructuring the upsell motion with sales."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "onboarding",
+    "synonyms": [
+      "implementation"
+    ],
+    "example_bullet": "Rewrote the 30-day onboarding playbook; cut time-to-first-value from ~18 to ~9 days."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Gainsight",
+    "synonyms": [
+      "CS platform"
+    ],
+    "example_bullet": "Measured time-to-first-value in Gainsight after the playbook rollout."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "Salesforce",
+    "synonyms": [
+      "CRM"
+    ],
+    "example_bullet": "Synced account health scores from Salesforce into the weekly CS standup."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "quarterly business review",
+    "synonyms": [
+      "QBR"
+    ],
+    "example_bullet": "Ran QBRs for top-10 accounts; documented expansion risks in the CRM."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "churn",
+    "synonyms": [
+      "retention risk"
+    ],
+    "example_bullet": "Flagged at-risk accounts using product-usage drops; partnered with support on save plays."
+  },
+  {
+    "role": "customer-success",
+    "level": "mid",
+    "category": "soft",
+    "keyword": "expansion",
+    "synonyms": [
+      "upsell"
+    ],
+    "example_bullet": "Closed three expansion deals from existing accounts in H2."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "customer success",
+    "synonyms": [
+      "CSM",
+      "client success"
+    ],
+    "example_bullet": "Owned 28 mid-market accounts; ran quarterly business reviews with each."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "net revenue retention",
+    "synonyms": [
+      "NRR",
+      "retention"
+    ],
+    "example_bullet": "Hit 112% NRR in FY24 after restructuring the upsell motion with sales."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "soft",
+    "keyword": "onboarding",
+    "synonyms": [
+      "implementation"
+    ],
+    "example_bullet": "Rewrote the 30-day onboarding playbook; cut time-to-first-value from ~18 to ~9 days."
+  },
+  {
+    "role": "customer-success",
+    "level": "senior",
+    "category": "technical",
+    "keyword": "Gainsight",
+    "synonyms": [
+      "CS platform"
+    ],
+    "example_bullet": "Measured time-to-first-value in Gainsight after the playbook rollout."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "engineering manager",
+    "synonyms": [
+      "EM",
+      "line manager"
+    ],
+    "example_bullet": "Managed 7 engineers on the payments platform; ran weekly 1:1s."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "hiring",
+    "synonyms": [
+      "recruiting"
+    ],
+    "example_bullet": "Hired 11 engineers across two teams in FY24; rewrote the loop after two offer reversals."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "career development",
+    "synonyms": [
+      "promotions"
+    ],
+    "example_bullet": "Sponsored two staff promotions; wrote promotion packets with calibration notes."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "1:1",
+    "synonyms": [
+      "one-on-one"
+    ],
+    "example_bullet": "Ran weekly 1:1s and quarterly career conversations for direct reports."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "OKRs",
+    "synonyms": [
+      "objectives"
+    ],
+    "example_bullet": "Shipped two of three Q3 OKRs; documented why the third slipped into Q4."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "technical",
+    "keyword": "technical design review",
+    "synonyms": [
+      "design review",
+      "RFC"
+    ],
+    "example_bullet": "Ran the RFC review where staff engineers present system designs."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "incident management",
+    "synonyms": [
+      "on-call",
+      "postmortem"
+    ],
+    "example_bullet": "Owned postmortems for two Sev-1 incidents; assigned follow-up actions."
+  },
+  {
+    "role": "engineering-management",
+    "level": "mid",
+    "category": "leadership",
+    "keyword": "budget",
+    "synonyms": [
+      "headcount",
+      "cloud spend"
+    ],
+    "example_bullet": "Owned the $4.8M cloud budget; cut infra cost ~22% by sunsetting legacy warehouse."
+  },
+  {
+    "role": "engineering-management",
+    "level": "senior",
+    "category": "leadership",
+    "keyword": "engineering manager",
+    "synonyms": [
+      "EM",
+      "line manager"
+    ],
+    "example_bullet": "Managed 7 engineers on the payments platform; ran weekly 1:1s."
+  },
+  {
+    "role": "engineering-management",
+    "level": "senior",
+    "category": "leadership",
+    "keyword": "hiring",
+    "synonyms": [
+      "recruiting"
+    ],
+    "example_bullet": "Hired 11 engineers across two teams in FY24; rewrote the loop after two offer reversals."
+  },
+  {
+    "role": "engineering-management",
+    "level": "senior",
+    "category": "leadership",
+    "keyword": "career development",
+    "synonyms": [
+      "promotions"
+    ],
+    "example_bullet": "Sponsored two staff promotions; wrote promotion packets with calibration notes."
+  },
+  {
+    "role": "engineering-management",
+    "level": "senior",
+    "category": "leadership",
+    "keyword": "1:1",
+    "synonyms": [
+      "one-on-one"
+    ],
+    "example_bullet": "Ran weekly 1:1s and quarterly career conversations for direct reports."
   }
 ]
